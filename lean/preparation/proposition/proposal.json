@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 5.1 . Uniformly for 0\\leq T\\leq n , f(d;T)\\leq\\exp\\bigl(n(\\log d-1+\\gamma)+O(nd^{-1/3})\\bigr)\\binom{n}{T}\\bigl(2e^{1-\\gamma}d^{-1/4}\\bigr)^{T}. (5.1)",
+      "id": "subcube-17",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ T : ℕ, T ≤ 2^(d-1) →\n    gkwFT d T ≤ Real.exp (gkwN d * (Real.log d - 1 + gkwGamma) +\n      C * gkwN d * (d : ℝ)^(-(1/3:ℝ))) * Nat.choose (2^(d-1)) T *\n      (2 * Real.exp (1-gkwGamma) * (d : ℝ)^(-(1/4:ℝ)))^T",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-394b8c6bb791a562610c2fe623e474cfc0451ec3",
+  "reading": {
+    "en": {
+      "contribution": "Partition counts by coverage of larger parts.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "This separates high dimensional parts from the residual partition.",
+      "statement": "Uniformly over integers $0\\le T\\le n$, $f(d;T)\\le\\exp(a+Cnd^{-1/3})\\binom nT(2e^{1-\\gamma}d^{-1/4})^T$ for an absolute $C>0$ and all large $d$.",
+      "title": "Partition counts by coverage of larger parts"
+    },
+    "zh": {
+      "contribution": "按高维部件覆盖量分类的划分计数。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "该界区分高维部件及剩余部分的贡献。",
+      "statement": "存在绝对常数 $C>0$，对充分大的 $d$ 和所有整数 $0\\le T\\le n$ 有 $f(d;T)\\le\\exp(a+Cnd^{-1/3})\\binom nT(2e^{1-\\gamma}d^{-1/4})^T$。",
+      "title": "按高维部件覆盖量分类的划分计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DC6-GKWLargePartCount",
+  "review_scope": {
+    "boundary_cases": "Zero large parts gives the restricted count.",
+    "correspondence": {
+      "conclusion": "Uniformly over integers $0\\le T\\le n$, $f(d;T)\\le\\exp(a+Cnd^{-1/3})\\binom nT(2e^{1-\\gamma}d^{-1/4})^T$ for an absolute $C>0$ and all large $d$.",
+      "correspondence": "The parity counts require exactly the prescribed coverage in each class. The constant precedes the coverage parameter.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+      "reviewer": "site-review-MQ91kgSqmdz8jRi6ee_IWkCWAGYWnIi_y9LvNg1NRnQ",
+      "scope": "p. 15, Lemma 5.1",
+      "source_statement": "Lemma 5.1 . Uniformly for 0\\leq T\\leq n , f(d;T)\\leq\\exp\\bigl(n(\\log d-1+\\gamma)+O(nd^{-1/3})\\bigr)\\binom{n}{T}\\bigl(2e^{1-\\gamma}d^{-1/4}\\bigr)^{T}. (5.1)"
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+    "nonvacuity": "Edge partitions have zero large parts.",
+    "preparer": "site-publication-394b8c6bb791a562610c2fe623e474cfc0451ec3",
+    "reviewer": "site-review-MQ91kgSqmdz8jRi6ee_IWkCWAGYWnIi_y9LvNg1NRnQ",
+    "source_sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc",
+    "target_digest": "87f4e1c8e30ed19e8b34fd2c3630024c86a6231764077a8cb3bc26eabffc4d94"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 15, Lemma 5.1",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "394b8c6bb791a562610c2fe623e474cfc0451ec3",
+    "sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc"
+  },
+  "source_digest": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc",
+  "sources": {
+    "README.md": {
+      "sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\nnoncomputable def gkwFT (d T : ℕ) : ℝ :=\n  {P ∈ gkwPartitions 2 d Set.univ Set.univ |\n    gkwBalanced {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ≥ 3, gkwCube B r} T}.ncard\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ T : ℕ, T ≤ 2^(d-1) →\n    gkwFT d T ≤ Real.exp (gkwN d * (Real.log d - 1 + gkwGamma) +\n      C * gkwN d * (d : ℝ)^(-(1/3:ℝ))) * Nat.choose (2^(d-1)) T *\n      (2 * Real.exp (1-gkwGamma) * (d : ℝ)^(-(1/4:ℝ)))^T\n",
+    "state": "preparing",
+    "target_digest": "87f4e1c8e30ed19e8b34fd2c3630024c86a6231764077a8cb3bc26eabffc4d94"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Coverage zero gives the partitions into small parts.",
+      "clause": "subcube-17",
+      "conclusion": "The count is at most the printed product.",
+      "definitions": "The count uses exact coverage in both parity classes.",
+      "dependencies": "Uses binomial coefficients and real powers.",
+      "hypotheses": "The coverage number is at most the size of a parity class.",
+      "nonvacuity": "Partitions into edges have coverage zero.",
+      "quantifiers": "One constant serves all admissible coverage numbers.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d7af1f39e101233877d38206a62c8eb1f5484e816861cca45a22c97c4dce6172",
+  "repository": "lean4human/L4H-20261216-083419-7DC6-GKWLargePartCount",
+  "reviewer_operation": "site-review-MQ91kgSqmdz8jRi6ee_IWkCWAGYWnIi_y9LvNg1NRnQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma bounds the number of partitions whose parts of dimension at least three cover a given number of vertices of each parity. The target has the printed product of three factors and one constant for all admissible numbers in all large dimensions.",
+  "source_digest": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc",
+  "target_id": "proposition"
+}
