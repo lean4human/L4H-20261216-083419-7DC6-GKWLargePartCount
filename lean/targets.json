@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "87f4e1c8e30ed19e8b34fd2c3630024c86a6231764077a8cb3bc26eabffc4d94",
-      "source": {
-        "revision": "394b8c6bb791a562610c2fe623e474cfc0451ec3",
-        "path": "README.md",
-        "sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 15, Lemma 5.1",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Uniformly over integers $0\\le T\\le n$, $f(d;T)\\le\\exp(a+Cnd^{-1/3})\\binom nT(2e^{1-\\gamma}d^{-1/4})^T$ for an absolute $C>0$ and all large $d$.",
@@ -37,7 +23,45 @@
           "title": "按高维部件覆盖量分类的划分计数",
           "value": "该界区分高维部件及剩余部分的贡献。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero large parts gives the restricted count.",
+        "correspondence": {
+          "conclusion": "Uniformly over integers $0\\le T\\le n$, $f(d;T)\\le\\exp(a+Cnd^{-1/3})\\binom nT(2e^{1-\\gamma}d^{-1/4})^T$ for an absolute $C>0$ and all large $d$.",
+          "correspondence": "The parity counts require exactly the prescribed coverage in each class. The constant precedes the coverage parameter.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+          "reviewer": "site-review-MQ91kgSqmdz8jRi6ee_IWkCWAGYWnIi_y9LvNg1NRnQ",
+          "scope": "p. 15, Lemma 5.1",
+          "source_statement": "Lemma 5.1 . Uniformly for 0\\leq T\\leq n , f(d;T)\\leq\\exp\\bigl(n(\\log d-1+\\gamma)+O(nd^{-1/3})\\bigr)\\binom{n}{T}\\bigl(2e^{1-\\gamma}d^{-1/4}\\bigr)^{T}. (5.1)"
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+        "evidence": {
+          "audit_sha256": "4bd4db7c3cbdad9ca92394440c5a03b7c9affb81c59d09462d47810d94e59354",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d7af1f39e101233877d38206a62c8eb1f5484e816861cca45a22c97c4dce6172"
+        },
+        "nonvacuity": "Edge partitions have zero large parts.",
+        "preparer": "site-publication-394b8c6bb791a562610c2fe623e474cfc0451ec3",
+        "reviewer": "site-review-MQ91kgSqmdz8jRi6ee_IWkCWAGYWnIi_y9LvNg1NRnQ",
+        "source_sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc",
+        "target_digest": "87f4e1c8e30ed19e8b34fd2c3630024c86a6231764077a8cb3bc26eabffc4d94"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 15, Lemma 5.1",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "394b8c6bb791a562610c2fe623e474cfc0451ec3",
+        "sha256": "88331cf1ab302ebafbfd480364a85a191aa1ca8d7838bd930f6e6e93a96272dc"
+      },
+      "state": "ready",
+      "target_digest": "87f4e1c8e30ed19e8b34fd2c3630024c86a6231764077a8cb3bc26eabffc4d94"
     }
   }
 }
