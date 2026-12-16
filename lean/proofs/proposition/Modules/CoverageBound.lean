@@ -72,7 +72,10 @@ theorem large_bound_from_subset
       ((gkwPartitions 2 d {0,1,2} A).ncard : ℝ) ≤
         Real.exp ((A.ncard : ℝ)/2*(Real.log d-1+gkwGamma) +
           C*gkwN d*(d:ℝ)^(-(1/3:ℝ)))) :
-    wishpool_target_prop := by
+    (∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ T : ℕ, T ≤ 2^(d-1) →
+    gkwFT d T ≤ Real.exp (gkwN d * (Real.log d - 1 + gkwGamma) +
+      C * gkwN d * (d : ℝ)^(-(1/3:ℝ))) * Nat.choose (2^(d-1)) T *
+      (2 * Real.exp (1-gkwGamma) * (d : ℝ)^(-(1/4:ℝ)))^T) := by
   obtain ⟨C,hC,ev⟩ := hyp
   refine ⟨C,hC,?_⟩
   filter_upwards [ev,Filter.eventually_ge_atTop (1:ℕ)] with d h hd T hT
